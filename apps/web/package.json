@@ -9,9 +9,6 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@repo/ui": "file:../../packages/ui",
-    "@repo/core": "file:../../packages/core",
-    "@repo/config": "file:../../packages/config",
     "next": "^14.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -23,11 +20,21 @@
     "@trpc/server": "^10.45.0",
     "zod": "^3.22.4",
     "lucide-react": "^0.294.0",
-    "date-fns": "^2.30.0"
+    "date-fns": "^2.30.0",
+    "@radix-ui/react-alert-dialog": "^1.0.5",
+    "@radix-ui/react-avatar": "^1.0.4",
+    "@radix-ui/react-dialog": "^1.0.5",
+    "@radix-ui/react-dropdown-menu": "^2.0.6",
+    "@radix-ui/react-label": "^2.0.2",
+    "@radix-ui/react-select": "^2.0.0",
+    "@radix-ui/react-slot": "^1.0.2",
+    "@radix-ui/react-tabs": "^1.0.4",
+    "@radix-ui/react-toast": "^1.1.5",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
   },
   "devDependencies": {
-    "@repo/typescript-config": "file:../../packages/typescript-config",
-    "@repo/eslint-config": "file:../../packages/eslint-config",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",

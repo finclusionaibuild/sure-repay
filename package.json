@@ -1,29 +1,17 @@
 {
   "name": "surerepay",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "turbo build",
-    "dev": "turbo dev --parallel",
+    "dev": "cd apps/web && npm run dev",
     "dev:web": "cd apps/web && npm run dev",
-    "lint": "turbo lint",
+    "build": "cd apps/web && npm run build",
+    "start": "cd apps/web && npm run start",
+    "lint": "cd apps/web && npm run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
-    "db:push": "pnpm --filter @repo/db db:push",
-    "db:seed": "pnpm --filter @repo/db db:seed",
-    "db:studio": "pnpm --filter @repo/db db:studio",
-    "test": "turbo test",
-    "clean": "turbo clean && rm -rf node_modules"
-  },
-  "dependencies": {
-    "turbo": "^2.0.0"
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules"
   },
   "devDependencies": {
-    "@repo/eslint-config": "file:./packages/eslint-config",
-    "@repo/typescript-config": "file:./packages/typescript-config",
     "prettier": "^3.1.0"
-  },
-
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ]
+  }
 }

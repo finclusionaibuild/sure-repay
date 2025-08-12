@@ -1,6 +1,6 @@
 'use client';
 
-import { Card, CardContent, CardHeader, CardTitle, Button, Badge } from '@repo/ui';
+import { Card, CardContent, CardHeader, CardTitle, Button, Badge } from '../../../components/ui';
 import { 
   CreditCard, 
   DollarSign, 
@@ -113,7 +113,7 @@ export default function BorrowerDashboard() {
           </Button>
         </div>
 
-        {/* Stats Cards */}
+        {/* Stats Grid */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           <Card>
             <CardContent className="p-4">
@@ -172,7 +172,7 @@ export default function BorrowerDashboard() {
           </Card>
         </div>
 
-        {/* Next Payment Alert */}
+        {/* Payment Alert */}
         {borrowerStats.nextPayment.daysUntilDue <= 7 && (
           <Card className="border-yellow-200 bg-yellow-50">
             <CardContent className="p-4">
@@ -186,7 +186,7 @@ export default function BorrowerDashboard() {
                     ({borrowerStats.nextPayment.daysUntilDue} days from now)
                   </p>
                 </div>
-                <Button size="sm" variant="outline">
+                <Button className="border border-yellow-300 bg-white text-yellow-700 hover:bg-yellow-50">
                   Pay Now
                 </Button>
               </div>
@@ -201,7 +201,7 @@ export default function BorrowerDashboard() {
             <CardHeader>
               <CardTitle className="flex items-center justify-between">
                 My Loans
-                <Badge variant="secondary">{borrowerStats.totalLoans} total</Badge>
+                <Badge className="bg-gray-100 text-gray-800">{borrowerStats.totalLoans} total</Badge>
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-4">
@@ -212,7 +212,7 @@ export default function BorrowerDashboard() {
                       <h4 className="font-semibold text-sm">{loan.purpose}</h4>
                       <p className="text-xs text-gray-600">{loan.lender}</p>
                     </div>
-                    <Badge className={getStatusColor(loan.status)} variant="outline">
+                    <Badge className={getStatusColor(loan.status)}>
                       {loan.status}
                     </Badge>
                   </div>
@@ -250,7 +250,7 @@ export default function BorrowerDashboard() {
                   )}
 
                   <div className="flex space-x-2 pt-2">
-                    <Button size="sm" variant="outline" className="flex-1">
+                    <Button className="flex-1 border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">
                       <Eye className="w-3 h-3 mr-1" />
                       View Details
                     </Button>
@@ -271,7 +271,6 @@ export default function BorrowerDashboard() {
                   <div className="flex items-center justify-between mb-2">
                     <span className="font-semibold">{formatCurrency(payment.amount)}</span>
                     <Badge 
-                      variant="outline"
                       className={payment.daysUntil <= 7 ? 'border-yellow-500 text-yellow-700' : ''}
                     >
                       {payment.daysUntil} days
@@ -284,7 +283,7 @@ export default function BorrowerDashboard() {
                   </div>
                   
                   {payment.daysUntil <= 7 && (
-                    <Button size="sm" className="w-full mt-3">
+                    <Button className="w-full mt-3">
                       Pay Now
                     </Button>
                   )}
@@ -301,19 +300,19 @@ export default function BorrowerDashboard() {
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              <Button variant="outline" className="h-20 flex-col">
+              <Button className="h-20 flex-col border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">
                 <Plus className="w-6 h-6 mb-2" />
                 Apply for Loan
               </Button>
-              <Button variant="outline" className="h-20 flex-col">
+              <Button className="h-20 flex-col border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">
                 <CreditCard className="w-6 h-6 mb-2" />
                 Link Account
               </Button>
-              <Button variant="outline" className="h-20 flex-col">
+              <Button className="h-20 flex-col border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">
                 <Calendar className="w-6 h-6 mb-2" />
                 Payment History
               </Button>
-              <Button variant="outline" className="h-20 flex-col">
+              <Button className="h-20 flex-col border border-gray-300 bg-white text-gray-700 hover:bg-gray-50">
                 <AlertCircle className="w-6 h-6 mb-2" />
                 Support
               </Button>
