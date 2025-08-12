@@ -193,3 +193,6 @@ export function BorrowerLayout({ children }: BorrowerLayoutProps) {
     </div>
   );
 }
+
+// Add default export
+export default BorrowerLayout;

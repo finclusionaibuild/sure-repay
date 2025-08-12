@@ -11,7 +11,7 @@ import {
   TrendingUp,
   Clock
 } from 'lucide-react';
-import { BorrowerLayout } from '@/components/layouts/BorrowerLayout';
+import BorrowerLayout from '../../../components/layouts/BorrowerLayout';
 
 // Mock data
 const borrowerStats = {
