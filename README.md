@@ -4,6 +4,7 @@ A secure, automated repayment and fallback system that connects lenders and borr
 
 ## 🚀 Quick Start
 
+### Using pnpm (Recommended)
 ```bash
 # Install dependencies
 pnpm install
@@ -17,6 +18,26 @@ pnpm db:seed
 
 # Open in browser
 open http://localhost:3000
+```
+
+### Using npm
+```bash
+# Run the setup script
+./setup-npm.sh
+
+# Or install manually
+npm install
+cd packages/ui && npm install && cd ../..
+cd packages/core && npm install && cd ../..
+cd packages/config && npm install && cd ../..
+cd packages/typescript-config && npm install && cd ../..
+cd packages/eslint-config && npm install && cd ../..
+cd apps/web && npm install && cd ../..
+
+# Start development server
+npm run dev:web
+# or
+cd apps/web && npm run dev
 ```
 
 ## 🏗 Architecture

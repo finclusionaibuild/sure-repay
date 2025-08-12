@@ -9,9 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@repo/ui": "workspace:*",
-    "@repo/core": "workspace:*",
-    "@repo/config": "workspace:*",
+    "@repo/ui": "file:../../packages/ui",
+    "@repo/core": "file:../../packages/core",
+    "@repo/config": "file:../../packages/config",
     "next": "^14.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -26,8 +26,8 @@
     "date-fns": "^2.30.0"
   },
   "devDependencies": {
-    "@repo/typescript-config": "workspace:*",
-    "@repo/eslint-config": "workspace:*",
+    "@repo/typescript-config": "file:../../packages/typescript-config",
+    "@repo/eslint-config": "file:../../packages/eslint-config",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",
