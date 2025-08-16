@@ -1,5 +1,7 @@
 {
   "/(borrower)/borrower/page": "app/(borrower)/borrower/page.js",
+  "/page": "app/page.js",
+  "/test-surebanker/page": "app/test-surebanker/page.js",
   "/auth/signin/page": "app/auth/signin/page.js",
-  "/demo/page": "app/demo/page.js"
+  "/(lenders)/lenders/page": "app/(lenders)/lenders/page.js"
 }
